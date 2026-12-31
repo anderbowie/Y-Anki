@@ -1,0 +1,15 @@
+<div class="sheet">
+  {{#类型}}<div class="label">{{类型}}</div>{{/类型}}
+  <div class="row"><div class="head" lang="en">{{英文}}</div>{{音频}}</div>
+  {{#音标}}<div class="ipa">{{音标}}</div>{{/音标}}
+  <div class="meaning">{{#词性}}<span>{{词性}}</span> {{/词性}}{{中文}}</div>
+  {{#例句}}
+  <div class="band">
+    <div class="label">例句</div>
+    <div class="row"><div class="en" lang="en">{{例句}}</div>{{例句音频}}</div>
+    {{#例句译文}}<div class="translation">{{例句译文}}</div>{{/例句译文}}
+  </div>
+  {{/例句}}
+  {{#搭配}}<div class="band"><div class="label">常见搭配</div>{{搭配}}</div>{{/搭配}}
+  {{#提示}}<div class="band extra"><div class="label">理解提示</div>{{提示}}</div>{{/提示}}
+</div>

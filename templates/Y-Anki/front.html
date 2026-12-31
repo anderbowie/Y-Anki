@@ -1,0 +1,13 @@
+{{#英文}}
+<div class="sheet">
+  {{#听力}}
+    {{#音频}}<div class="listen">{{音频}}</div>{{/音频}}
+    {{^音频}}<div class="listen">请补充音频</div>{{/音频}}
+  {{/听力}}
+  {{^听力}}
+    {{#类型}}<div class="label">{{类型}}</div>{{/类型}}
+    <div class="row"><div class="head" lang="en">{{英文}}</div>{{音频}}</div>
+    {{#音标}}<div class="ipa">{{音标}}</div>{{/音标}}
+  {{/听力}}
+</div>
+{{/英文}}

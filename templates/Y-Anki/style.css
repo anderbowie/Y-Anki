@@ -1,0 +1,34 @@
+.card {
+  --desk:#e4f3f3; --sky:#cceff1; --mint:#e0f6f4; --mist:#eff9f8;
+  --ink:#101e21; --accent:#076775; --dot:#38a7ac; --glass:rgba(255,255,255,.68);
+  background:var(--desk); color:var(--ink); margin:0; padding:16px 10px;
+  font:16px/1.6 "Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  text-align:left;
+}
+.card.nightMode,.nightMode .card,.card.night_mode,.night_mode .card {
+  --desk:#101c20; --sky:#15373c; --mint:#163036; --mist:#12262b;
+  --ink:#f5fbfa; --accent:#86e2e5; --dot:#66cacb; --glass:rgba(255,255,255,.07);
+}
+.sheet {
+  box-sizing:border-box; max-width:430px; margin:0 auto; padding:24px 20px;
+  background:linear-gradient(155deg,var(--sky),var(--mint) 48%,var(--mist));
+  border-radius:28px; overflow-wrap:anywhere; box-shadow:0 8px 30px #143e4310;
+}
+.row {display:flex; align-items:center; justify-content:space-between; gap:10px}
+.head,.en {min-width:0; font:21px/1.4 Georgia,"Noto Serif",serif}
+.head {font-size:clamp(25px,7vw,34px); font-weight:600}
+.sheet b,.label,.meaning span,.ipa {color:var(--accent)}
+.ipa {margin-top:6px; font-family:"Segoe UI",Arial,sans-serif}
+.meaning {margin-top:14px; font-size:18px}
+.label {font-size:14px; font-weight:600; margin-bottom:8px}
+.label::before {content:""; display:inline-block; width:6px; height:6px;
+  background:var(--dot); border-radius:50%; margin:0 8px 3px 0}
+.band {background:var(--glass); border-radius:19px; margin:14px -8px 0; padding:14px}
+.extra {background:transparent; border:1px solid var(--dot)}
+.translation {margin-top:6px}
+.listen {display:flex; align-items:center; justify-content:center; min-height:150px; flex-wrap:wrap}
+.sheet .replay-button {flex:none; margin:0}
+.sheet .replay-button svg {width:42px; height:42px}
+.listen .replay-button svg {width:60px; height:60px}
+.sheet .replay-button svg circle {fill:var(--accent); stroke:none}
+.sheet .replay-button svg path {fill:var(--mist)}
